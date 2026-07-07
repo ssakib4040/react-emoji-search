@@ -1,5 +1,6 @@
 import { Component } from "react";
 import "./App.css";
+import { Analytics } from "@vercel/analytics/react";
 
 import filterEmoji from "./filterEmoji";
 
@@ -27,6 +28,7 @@ export default class App extends Component {
         <Header />
         <SearchInput textChange={this.handleSearchChange} />
         <EmojiResults emojiData={this.state.filteredEmoji} />
+        <Analytics />
       </div>
     );
   }
